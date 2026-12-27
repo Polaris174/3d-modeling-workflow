@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-27",
+  "benchmark": 3,
+  "skill": "6.3-draft.5",
+  "model": "GPT-6.3 Astra High",
+  "elapsed_seconds": 853.74,
+  "elapsed_precision": "milliseconds",
+  "top_level_tool_calls": 70,
+  "exec_calls": 58,
+  "wait_calls": 11,
+  "user_question_calls": 1,
+  "token_usage": {
+    "uncached_input_plus_output": 119687,
+    "total": 5252915,
+    "input": 5226854,
+    "cached_input": 5133228,
+    "uncached_input": 93626,
+    "output": 26061
+  },
+  "budget": {
+    "export_triangles": 10000,
+    "file_bytes": 40000000,
+    "max_texture_side_px": 4096
+  },
+  "glb": {
+    "bytes": 8977804,
+    "sha256": "76430e7755f25592ce3832b59d99c5cd251548e597063eb78c483638c94a2f82",
+    "scene_triangles": 9936,
+    "unique_mesh_triangles": 9936,
+    "exported_vertices": 17318,
+    "meshes": 1,
+    "primitives": 22,
+    "materials": 22,
+    "embedded_images": 18,
+    "max_texture_side_px": 4096
+  },
+  "blend": {
+    "meshes": 18,
+    "raw_triangles": 9936,
+    "evaluated_triangles": 9936,
+    "active_modifiers": 0,
+    "bytes": 7532070,
+    "sha256": "824aac9e618d0d11b0a85131a5d4152f5f3bd7ad1b7ebe5e4edf896b4e6ea198"
+  },
+  "no_skill_control": {
+    "benchmark": 1,
+    "rerun": false,
+    "explicit_triangle_budget": null,
+    "triangles": 222444,
+    "bytes": 21064124
+  },
+  "qa": {
+    "budget": "PASS",
+    "visual_fidelity": "FAIL",
+    "target_application": "NOT RUN",
+    "flash_shoe_fit": "NOT RUN",
+    "semantic_gate": "FAIL"
+  }
+}

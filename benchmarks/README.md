@@ -1,0 +1,16 @@
+# Benchmarks
+
+**English** · [Русский](README.ru.md) · [Project](../README.md)
+
+Newest first. Experimental skill drafts are evaluated separately from the downloadable release. The original no-skill model is reused unchanged as a visual reference in later tests.
+
+| Test | Skill draft | Export ceiling | Export triangles | Geometry budget | Reference fidelity | Uncached input + output |
+|---|---|---:|---:|---|---|---:|
+| [05 — independent acceptance](canon-ae1-10k-draft7/README.md) | 6.3-draft.7 | 10,000 | 9,990 | PASS | FAIL | 144,417 |
+| [04 — fidelity regression](canon-ae1-10k-draft6/README.md) | 6.3-draft.6 | 10,000 | 9,826 | PASS | FAIL | 137,443 |
+| [03 — master and export](canon-ae1-10k-draft5/README.md) | 6.3-draft.5 | 10,000 | 9,936 | PASS | FAIL | 119,687 |
+| [02 — 10K stress test](canon-ae1-10k-triangle-budget/README.md) | 6.3-draft.4 | 10,000 | 9,958 | PASS | FAIL | 112,358 |
+| [01 — paired workflow](canon-ae1-target-polygon-budget/README.md) | 6.3-draft.2 | 60,000 | 43,976 | PASS | FAIL | 165,513 |
+| [01 — no-skill control](canon-ae1-target-polygon-budget/README.md) | None | Not supplied | 222,444 | N/A | Approximation | 85,420 |
+
+Each case preserves its prompt, conditions, measured JSON, comparison images, and limitations. A change in the budget, prompt, or QA scope is not a controlled A/B test. Technical metrics and visual fidelity are evaluated separately. Session tokens do not measure billing or subscription quotas.

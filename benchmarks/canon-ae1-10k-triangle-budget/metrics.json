@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-27",
+  "benchmark": 2,
+  "skill": "6.3-draft.4",
+  "model": "GPT-6.3 Astra High",
+  "elapsed_seconds": 804.148,
+  "top_level_tool_calls": 50,
+  "exec_calls": 49,
+  "user_question_calls": 1,
+  "token_usage": {
+    "input": 3277344,
+    "cached_input": 3189084,
+    "uncached_input": 88260,
+    "output": 24098,
+    "uncached_input_plus_output": 112358,
+    "total": 3301442
+  },
+  "budget": {
+    "export_triangles": 10000,
+    "file_bytes": 40000000,
+    "max_texture_side_px": 4096
+  },
+  "glb": {
+    "bytes": 13099680,
+    "sha256": "504d198d13f8c8d81cbbbbf4b888d159a3b2c2dbdd478bad1829957d584ce585",
+    "scene_triangles": 9958,
+    "unique_mesh_triangles": 9958,
+    "exported_vertices": 12042,
+    "meshes": 1,
+    "primitives": 28,
+    "materials": 28,
+    "embedded_images": 26,
+    "base_color_maps": 16,
+    "normal_maps": 8,
+    "metallic_roughness_maps": 2,
+    "max_texture_side_px": 4096,
+    "geometry_triangles_area_below_1e-14_m2": 0,
+    "uv_triangles_area_below_1e-12": 24
+  },
+  "blend": {
+    "bytes": 11553757,
+    "sha256": "865f66897d6ead85a0ac9312e4de82e34d154cbeff7dde854ad3efe32eb285c8",
+    "meshes": 111,
+    "raw_triangles": 22242,
+    "evaluated_triangles": 80222,
+    "bevel_modifiers": 104,
+    "weighted_normal_modifiers": 104,
+    "evaluated_geometry_triangles_area_below_1e-14_m2": 340,
+    "evaluated_uv_triangles_area_below_1e-12": 298
+  },
+  "reference_archive_sha256": "ba3d59bafc48f879bb1da3a63e3b8f5bea78334502f9cbccb5432820e291c008",
+  "reference_photos_matching_benchmark_01": 10,
+  "qa": {
+    "budget": "PASS",
+    "visual_fidelity": "FAIL",
+    "target_application": "NOT RUN",
+    "flash_shoe_fit": "NOT RUN",
+    "separate_critical_part_table": "NOT EVIDENCED",
+    "sculta": "NOT EVIDENCED"
+  }
+}

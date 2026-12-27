@@ -1,0 +1,22 @@
+[
+  {
+    "file": "Canon_AE1.glb",
+    "bytes": 7416660,
+    "sha256": "218b31d839584f562f9e258581b5bc4df669e37961047801b1b169742fa8b9b1",
+    "meshes": 2,
+    "primitives": 22,
+    "unique_mesh_triangles": 43976,
+    "default_scene_triangles": 43976,
+    "embedded_images": 11
+  },
+  {
+    "file": "Canon AE-1 Silver.glb",
+    "bytes": 21064124,
+    "sha256": "4f3addc85f22629f6742c1dcd3d46adb3489e289fb7eef8fa336b568a060b7eb",
+    "meshes": 276,
+    "primitives": 276,
+    "unique_mesh_triangles": 222444,
+    "default_scene_triangles": 222444,
+    "embedded_images": 11
+  }
+]

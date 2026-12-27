@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">3D Modeling Workflow</title>
+  <desc id="desc">Reference-led 3D modeling, materials and validated export. The original stylized wireframe cube illustrates the workflow, not an actual benchmark asset.</desc>
+  <!-- Design approach informed by unslop by Damir Sokolovsky, CC BY 4.0. Original SVG geometry and layout. -->
+  <rect x="1" y="1" width="1198" height="338" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
+    <text x="56" y="64" font-size="18" font-weight="400" fill="#8b949e">Agent skill for 3D assets</text>
+    <text x="56" y="132" font-size="52" font-weight="600" fill="#f0f3f6">3D Modeling</text>
+    <text x="56" y="192" font-size="52" font-weight="600" fill="#f0f3f6">Workflow</text>
+    <text x="56" y="238" font-size="22" font-weight="400" fill="#8b949e">From reference research to a validated export.</text>
+    <text x="56" y="278" font-size="16" font-weight="400" fill="#8b949e">Geometry · Materials · Optimization · Export</text>
+  </g>
+  <g stroke="#58a6ff" stroke-width="2" stroke-linejoin="round"><path d="M849 101 L988 47 1125 102 987 161Z" fill="#21262d"/><path d="M849 101V235L987 294V161Z" fill="#161b22"/><path d="M987 161L1125 102V235L987 294Z" fill="#1c2736"/>
+<g stroke-opacity=".61" stroke-width="1.2"><path d="M884 88L1022 144M918 74L1056 129M952 60L1091 115M884 115L1022 61M918 129L1056 75M952 145L1091 88M849 135L987 194M849 168L987 227M849 202L987 261M884 115V250M918 130V264M952 146V279M987 194L1125 135M987 228L1125 169M987 261L1125 202M1021 147V279M1056 132V264M1090 117V249" fill="none"/></g>
+<path d="M849 235L988 180 1125 235M988 47V180M988 180L987 294" stroke="#8b949e" stroke-dasharray="5 6" opacity=".4" fill="none"/>
+</g>
+</svg>

@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-27",
+  "benchmark": 5,
+  "skill": "6.3-draft.7",
+  "model": "GPT-6.3 Astra High",
+  "elapsed_seconds": 1015.382,
+  "top_level_tool_calls": 69,
+  "exec_calls": 65,
+  "token_usage": {
+    "input": 5710921,
+    "cached_input": 5596086,
+    "uncached_input": 114835,
+    "output": 29582,
+    "uncached_input_plus_output": 144417,
+    "total": 5740503,
+    "scope": "parent session, excluding separately metered reviewer usage"
+  },
+  "budget": {
+    "export_triangles": 10000,
+    "file_bytes": 40000000,
+    "max_texture_side_px": 4096
+  },
+  "glb": {
+    "bytes": 9779572,
+    "sha256": "9c246a177d1721244fd2c3f55ad8dae6b78d139cd6525e485ea9e34ea6161132",
+    "scene_triangles": 9990,
+    "unique_mesh_triangles": 9990,
+    "exported_vertices": 13724,
+    "meshes": 1,
+    "primitives": 24,
+    "materials": 24,
+    "embedded_images": 26,
+    "normal_maps": 6,
+    "metallic_roughness_maps": 2,
+    "color_maps": 18,
+    "geometry_triangles_area_below_1e-14_m2": 0,
+    "uv_triangles_area_below_1e-12": 0,
+    "approx_weld_boundary_edges": 1294,
+    "approx_weld_edges_over_2_faces": 16,
+    "approx_weld_position_rounding_m": 1e-06
+  },
+  "blend": {
+    "bytes": 8779796,
+    "sha256": "d9ddea74345500a6cf59634f1aab2db158e9607724b2e5ff768bbc98a079331c",
+    "meshes": 130,
+    "raw_triangles": 8982,
+    "evaluated_triangles": 9990
+  },
+  "reference_archive_sha256": "ba3d59bafc48f879bb1da3a63e3b8f5bea78334502f9cbccb5432820e291c008",
+  "qa": {
+    "budget": "PASS",
+    "self_ledger": "PASS",
+    "run_independent_review": "PASS",
+    "external_visual_fidelity": "FAIL",
+    "target_application": "NOT RUN",
+    "flash_shoe_fit": "NOT RUN",
+    "sculta": "EVIDENCED"
+  },
+  "control": {
+    "benchmark": 1,
+    "triangles": 222444,
+    "new_run": false
+  }
+}
