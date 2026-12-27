@@ -1,0 +1,26 @@
+## 3. Geometry, assembly, and mating
+
+- Before generation, allocate detail: **geometry** (silhouette, primary form, functional openings, volume, moving parts); **textures** (microrelief, material, print, tiny seams, roughness, wear); **conditional** (decide by visibility, scale, camera distance, and purpose). Plan blockout, optimized mesh, UVs and textures. Do not model each tiny detail separately if maps can reproduce the required appearance.
+- Begin with a blockout of the primary masses and silhouette, then compare several orthographic and perspective views against references. Add medium-scale details, retopology and textures only after verifying proportions and construction. Do not present scattered primitives, arbitrary connections, repetitive ornamentation or impossible structures as a finished model.
+- Checks of axes, mounting surfaces, engagement depth and mating apply only to functional joints in mechanical assemblies. Do not impose mechanical-axis checks on standalone decorative props, organic forms or environments.
+
+- Verify units, scale, world matrices, origin/pivot, axis orientation, dimensions and actual vertex coordinates. Express measurements in a shared coordinate system. Do not apply transforms blindly: first verify effects on bindings and animation.
+- Fit new parts to the approved assembly. Do not move correctly functioning neighboring parts, stretch donors, or change the approved design merely to conceal fit errors. If a part does not fit, modify its own base or choose an alternative.
+- Preserve realistic thickness, radii, profiles, ends, fasteners, manufacturing/functional openings, mounting and working surfaces. Do not replace substantive construction with primitives to save polygons.
+- Check mirrored parts using world coordinates, axes, fasteners and normals. Do not erase functional asymmetry in the source.
+- For joints, verify the axis at two separate points, mating plane, angle, radial clearance, engagement depth and distance to stop where applicable. For pipes, verify cross-section, tangency and absence of sharp kinks. Coincidence at one central point does not establish coaxiality.
+- Distinguish expected contact at joints from unwanted intersections. Check neighboring parts, access to working elements and allowed extremes of moving assemblies. Do not claim dynamic compatibility from one static view.
+- Join static meshes compatible in function, material, and deformation if it improves assembly. Check shell continuity for a single solid part; Join alone does not weld surfaces. Remove unnecessary internal duplicates, overlaps, gaps, and degenerate faces.
+- Keep moving, removable, animated, replaceable parts and parts with distinct collision/rig/deformation bindings separate. Object count is not draw-call count: consider materials, visibility, instancing, batching and target engine.
+
+## 4. Topology: density is determined by the task, not by a Decimate percentage
+
+1. Record a baseline: vertices, triangles after triangulation, connected components, dimensions, materials, UVs and wireframe. For game meshes, consider actual vertex count after UV, normal and material splits.
+2. Distinguish primary structural form, silhouette, deformation zones, functional geometry and minor cosmetic relief. Compare scale and density to an appropriate exemplar.
+3. Preserve edges defining shape, curvature, openings, joints, seams and mounts, or supporting smoothing or deformation. Do not add loops on rigid, planar areas without a reason.
+4. Large optimized polygons on rigid planes are acceptable if final triangulation is sound. Do not leave a single giant n-gon on large deformable or bending panels: use purposeful intermediate edges distributed according to expected deformation. Preserve original flatness and surface thickness.
+5. Rebuild caps, planes and ring profiles from original contours. Close round surfaces with stable topology (for example, a radial fan or quad grid when appropriate to shape and deformation); avoid unpredictable triangulation of complex concave n-gons. Do not enforce all quads; valid triangles are acceptable in game meshes.
+6. Remove redundant longitudinal rings on straight tubes; retain sufficient density at bends. Select radial segments by screen size, silhouette, scale, exemplar and deformation mode. An eight-sided thin tube may sometimes suffice, but is not a universal standard.
+7. Avoid chaotic edges, long thin triangles, skewed quads and local density jumps where they cause artifacts. Keep support loop distribution even specifically in deformation zones.
+8. Do not use global Decimate/remesh as a replacement for deliberate retopology. A localized automatic candidate is acceptable if shape, topology, normals, UVs, clearances and deformation are checked. If quality deteriorates, rebuild the affected areas or retain the source.
+9. Compare bidirectional surface deviation (for example nearest-point distance in both directions), deviation distribution, dimensions, openings, and silhouette from matching views. Set thresholds based on scale, use case, exemplar and project requirements. Reduced polycount without preserved quality is not a success.

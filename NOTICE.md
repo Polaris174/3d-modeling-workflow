@@ -1,0 +1,5 @@
+# License scope / Область действия лицензии
+
+The [MIT License](LICENSE) applies to the project's original skill instructions, source code and original written documentation, including the v6.2 editions, to the extent the project owner holds rights in them. It does not grant rights to third-party photographs, trademarked branding, external assets, benchmark imagery or separately licensed tools. Reference photography is attributed to Green Mountain Camera; its redistribution rights are not asserted here. Canon and other marks belong to their respective holders.
+
+[Лицензия MIT](LICENSE) относится к оригинальным инструкциям скилла, исходному коду и собственным текстовым материалам проекта, включая версии v6.2, в пределах прав владельца проекта. Она не предоставляет прав на чужие фотографии, товарные знаки, внешние ассеты, иллюстрации бенчмарков или отдельно лицензированные инструменты. Фотографии-референсы принадлежат Green Mountain Camera; право на их распространение здесь не заявляется. Canon и прочие обозначения принадлежат соответствующим правообладателям.

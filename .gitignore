@@ -1,0 +1,19 @@
+# Local secrets and credentials (never commit these)
+.env
+.env.*
+!.env.example
+.secrets/
+credentials.json
+*.pem
+*.key
+*.pfx
+*.p12
+*.kdbx
+
+# Local tooling and generated cache
+.codex/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db
