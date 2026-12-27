@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-27",
+  "benchmark": 7,
+  "skill": "6.3-draft.9",
+  "model": "GPT-6.3 Astra High",
+  "elapsed_seconds": 972.194,
+  "top_level_tool_calls": 60,
+  "exec_calls": 57,
+  "token_usage": {
+    "input": 4372946,
+    "cached_input": 4277095,
+    "uncached_input": 95851,
+    "output": 28972,
+    "uncached_input_plus_output": 124823,
+    "total": 4401918,
+    "scope": "parent session; reviewer measured separately"
+  },
+  "independent_reviewer_token_usage": {
+    "input": 287856,
+    "cached_input": 255796,
+    "uncached_input": 32060,
+    "output": 2057,
+    "uncached_input_plus_output": 34117,
+    "total": 289913
+  },
+  "combined_measured_uncached_input_plus_output": 158940,
+  "budget": {
+    "export_triangles": 5000,
+    "file_bytes": null,
+    "max_texture_side_px": 4096
+  },
+  "scope": {
+    "target_application": "unspecified",
+    "framing": "close orbit and close-ups up to 4K",
+    "separate_moving_parts": false,
+    "paired_budget_control": false
+  },
+  "glb": {
+    "bytes": 11773720,
+    "sha256": "fe64da5cda055d7299bc8d8997246d4723c85ba890ac8704b969f37d62908fc7",
+    "scene_triangles": 4970,
+    "unique_mesh_triangles": 4970,
+    "exported_vertices": 5920,
+    "meshes": 12,
+    "primitives": 57,
+    "materials": 23,
+    "embedded_images": 20,
+    "normal_maps": 5,
+    "metallic_roughness_maps": 3,
+    "color_maps": 12,
+    "opaque_materials": 23,
+    "min_image_side_px": 128,
+    "max_image_side_px": 4096,
+    "degenerate_triangles_import_audit": 0,
+    "uv_meshes_import_audit": 12
+  },
+  "blend": {
+    "bytes": 10657938,
+    "sha256": "b640c8f589bf2cdc7f4078ef08beb21e189ddc0b261e50dfbaf9477220b05814",
+    "meshes": 12,
+    "faces": 2421,
+    "raw_triangles": 4970,
+    "evaluated_triangles": 4970
+  },
+  "qa": {
+    "triangle_budget": "PASS",
+    "byte_budget": "NOT RUN",
+    "texture_side_budget": "PASS",
+    "self_ledger": "PASS",
+    "run_independent_review": "PASS",
+    "run_independent_review_match": 18,
+    "run_independent_review_noncritical_issues": 2,
+    "external_visual_fidelity": "FAIL",
+    "target_application": "NOT RUN",
+    "target_performance": "NOT RUN",
+    "high_to_low_bake": "NOT RUN",
+    "analogue_mesh_inspection": "NOT RUN",
+    "analogue_metadata_only": true,
+    "reported_analogue_triangles": [
+      27700,
+      167800
+    ],
+    "sculta": "EVIDENCED"
+  },
+  "control": {
+    "benchmark": 1,
+    "triangles": 222444,
+    "new_run": false,
+    "matched_budget": false
+  },
+  "reference_archive_sha256": "ba3d59bafc48f879bb1da3a63e3b8f5bea78334502f9cbccb5432820e291c008"
+}

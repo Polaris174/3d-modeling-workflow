@@ -6,6 +6,8 @@ Newest first. Experimental skill drafts are evaluated separately from the downlo
 
 | Test | Skill draft | Export ceiling | Export triangles | Geometry budget | Reference fidelity | Uncached input + output |
 |---|---|---:|---:|---|---|---:|
+| [07 — 5K budget](canon-ae1-5k-draft9/README.md) | 6.3-draft.9 | 5,000 | 4,970 | PASS | FAIL | 124,823 |
+| [06 — brief and single material](canon-ae1-10k-draft8/README.md) | 6.3-draft.8 | 10,000 | 9,716 | PASS | FAIL | 135,894 |
 | [05 — independent acceptance](canon-ae1-10k-draft7/README.md) | 6.3-draft.7 | 10,000 | 9,990 | PASS | FAIL | 144,417 |
 | [04 — fidelity regression](canon-ae1-10k-draft6/README.md) | 6.3-draft.6 | 10,000 | 9,826 | PASS | FAIL | 137,443 |
 | [03 — master and export](canon-ae1-10k-draft5/README.md) | 6.3-draft.5 | 10,000 | 9,936 | PASS | FAIL | 119,687 |
@@ -14,3 +16,5 @@ Newest first. Experimental skill drafts are evaluated separately from the downlo
 | [01 — no-skill control](canon-ae1-target-polygon-budget/README.md) | None | Not supplied | 222,444 | N/A | Approximation | 85,420 |
 
 Each case preserves its prompt, conditions, measured JSON, comparison images, and limitations. A change in the budget, prompt, or QA scope is not a controlled A/B test. Technical metrics and visual fidelity are evaluated separately. Session tokens do not measure billing or subscription quotas.
+
+Token counts in the table cover parent sessions only; separately metered reviewer usage for the new tests: Draft 8 — 27,169; Draft 9 — 34,117 uncached input plus output tokens.

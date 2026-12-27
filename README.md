@@ -42,22 +42,22 @@ For games and mods, editing/VFX, product visualization, animation, and 3D printi
 
 ## Latest benchmark
 
-**[Benchmark 05 — 6.3-draft.7: 10K budget and independent acceptance](benchmarks/canon-ae1-10k-draft7/README.md)**
+**[Benchmark 07 — 6.3-draft.9: 5K budget and mesh construction](benchmarks/canon-ae1-5k-draft9/README.md)**
 
 Input references: [original product photographs](https://www.gmcamera.com/product/used-canon-ae-1-35mm-slr-silver-camera-w-50mm-f-1-8-lens/) · 10 views selected from the Green Mountain Camera gallery.
 
-[![Benchmark 05: 9,990 triangles, Blender mesh, original control and metrics](benchmarks/canon-ae1-10k-draft7/assets/benchmark-summary.jpg)](benchmarks/canon-ae1-10k-draft7/README.md)
+[![Benchmark 07: 4,970 triangles, meshes and original control](benchmarks/canon-ae1-5k-draft9/assets/benchmark-summary.jpg)](benchmarks/canon-ae1-5k-draft9/README.md)
 
-| Metric | Draft 7 | No-skill control |
+| Metric | Draft 9 | No-skill control |
 |---|---:|---:|
-| Triangles | 9,990 / 10,000 | 222,444 |
-| GLB size | 9.78 MB | 21.06 MB |
-| Wall time | 16:55 | 16:40 |
-| Uncached input + output | 144,417 | 85,420 |
+| Triangles | 4,970 / 5,000 | 222,444 |
+| GLB size | 11.77 MB | 21.06 MB |
+| Wall time | 16:12 | 16:40 |
+| Uncached input + output (parent session) | 124,823 | 85,420 |
 
-Budget passed; visual fidelity did not. Experimental draft, not the downloadable release.
+Budget passed; visual fidelity did not. The independent reviewer used another 34,117 uncached-input-plus-output tokens. The unchanged unbudgeted control is not a new paired test. Draft 8 (10K) and Draft 9 (5K) have different conditions; fewer triangles do not establish improved quality. Experimental draft, not the downloadable release.
 
-[All five benchmarks, version comparison and test conditions →](benchmarks/README.md)
+[All seven benchmarks, version comparison and test conditions →](benchmarks/README.md)
 
 ## Optional tools
 

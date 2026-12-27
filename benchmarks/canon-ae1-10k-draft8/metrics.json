@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-27",
+  "benchmark": 6,
+  "skill": "6.3-draft.8",
+  "model": "GPT-6.3 Astra High",
+  "elapsed_seconds": 1028.375,
+  "top_level_tool_calls": 73,
+  "exec_calls": 65,
+  "token_usage": {
+    "input": 5996039,
+    "cached_input": 5889720,
+    "uncached_input": 106319,
+    "output": 29575,
+    "uncached_input_plus_output": 135894,
+    "total": 6025614,
+    "scope": "parent session, excluding separately metered reviewer usage"
+  },
+  "independent_reviewer_usage": {
+    "model": "GPT-6.3 Astra High",
+    "elapsed_seconds": 105.603,
+    "top_level_tool_calls": 15,
+    "exec_calls": 14,
+    "input": 455158,
+    "cached_input": 430988,
+    "uncached_input": 24170,
+    "output": 2999,
+    "uncached_input_plus_output": 27169,
+    "total": 458157
+  },
+  "measured_combined_token_usage": {
+    "uncached_input_plus_output": 163063,
+    "total": 6483771,
+    "scope": "parent plus recorded independent reviewer, not billing or quota"
+  },
+  "budget": {
+    "export_triangles": 10000,
+    "file_bytes": 40000000,
+    "materials": 1,
+    "max_texture_side_px": 4096,
+    "texture_resolution_scope": "4K maps selected by run; user specified GLB-size-dependent resolution"
+  },
+  "glb": {
+    "bytes": 15071628,
+    "sha256": "53a4faf45b2aa195f2e15e3265d35bc483f018e21a6c2b6ba14a60ded5e88ab5",
+    "scene_triangles": 9716,
+    "unique_mesh_triangles": 9716,
+    "exported_vertices": 14155,
+    "meshes": 12,
+    "primitives": 12,
+    "materials": 1,
+    "embedded_images": 3,
+    "normal_maps": 1,
+    "metallic_roughness_maps": 1,
+    "color_maps": 1,
+    "embedded_image_dimensions": [
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ]
+    ],
+    "native_blender_clean_import": {
+      "version": "4.5.18",
+      "meshes": 12,
+      "vertices": 14155,
+      "edges": 21643,
+      "faces": 9716,
+      "triangles": 9716
+    }
+  },
+  "blend": {
+    "bytes": 14399672,
+    "sha256": "947d4cf41509f48fc5ee3a66eb80b05bf0040ec9f0513d5b128b680fe9b14cd8",
+    "meshes": 12,
+    "source_vertices": 6010,
+    "source_polygon_faces": 4178,
+    "evaluated_triangles": 9716,
+    "measurement_scope": "mesh statistics reported by benchmark run; GLB counts independently verified"
+  },
+  "reference_archive_sha256": "ba3d59bafc48f879bb1da3a63e3b8f5bea78334502f9cbccb5432820e291c008",
+  "qa": {
+    "budget": "PASS",
+    "self_ledger": "PASS",
+    "run_independent_review": "PASS",
+    "run_independent_review_final_criteria": 7,
+    "run_independent_review_sha256_matches_glb": true,
+    "external_visual_fidelity": "FAIL",
+    "target_application": "NOT RUN",
+    "flash_shoe_fit": "NOT RUN",
+    "sculta": "EVIDENCED",
+    "high_to_low_bake": "NOT VERIFIED"
+  },
+  "control": {
+    "benchmark": 1,
+    "triangles": 222444,
+    "new_run": false
+  }
+}
