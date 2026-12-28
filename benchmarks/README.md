@@ -6,6 +6,7 @@ Newest first. Experimental skill drafts are evaluated separately from the downlo
 
 | Test | Skill draft | Export ceiling | Export triangles | Geometry budget | Reference fidelity | Uncached input + output |
 |---|---|---:|---:|---|---|---:|
+| [11 — 500-triangle budget, spatial relief bake](canon-ae1-500-draft13/README.md) | 6.3-draft.13 | 500 | 500 | PASS | PARTIAL | 174,553 |
 | [10 — 500-triangle budget, relief bake](canon-ae1-500-draft12/README.md) | 6.3-draft.12 | 500 | 498 | PASS | PARTIAL | 143,504 |
 | [09 — 1K game-ready brief](canon-ae1-1k-draft11/README.md) | 6.3-draft.11 | 1,000 | 1,000 | PASS | FAIL | 135,644 |
 | [08 — 5K, single atlas](canon-ae1-5k-draft10/README.md) | 6.3-draft.10 | 5,000 | 4,998 | PASS | FAIL | 154,090 |
@@ -20,4 +21,4 @@ Newest first. Experimental skill drafts are evaluated separately from the downlo
 
 Each case preserves its prompt, conditions, measured JSON, comparison images, and limitations. A change in the budget, prompt, or QA scope is not a controlled A/B test. Technical metrics and visual fidelity are evaluated separately. Session tokens do not measure billing or subscription quotas.
 
-Token counts in the table cover parent sessions only; separately metered reviewer usage for the new tests: Draft 8 — 27,169; Draft 9 — 34,117; Draft 10 — 44,329; Draft 11 — 60,914; Draft 12 — 34,056 uncached input plus output tokens.
+Token counts in the table cover parent sessions only; separately metered reviewer usage for the new tests: Draft 8 — 27,169; Draft 9 — 34,117; Draft 10 — 44,329; Draft 11 — 60,914; Draft 12 — 34,056; Draft 13 — 125,100 uncached input plus output tokens.

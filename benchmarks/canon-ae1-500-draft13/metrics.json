@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-28",
+  "benchmark": 11,
+  "skill": "6.3-draft.13",
+  "model": "GPT-6.3 Astra High",
+  "elapsed_seconds": 1563.588,
+  "token_usage": {
+    "uncached_input_plus_output": 174553,
+    "scope": "parent session; reviewers measured separately"
+  },
+  "independent_reviewer_token_usage": [
+    {
+      "iteration": 1,
+      "uncached_input_plus_output": 42382,
+      "verdict": "FAIL"
+    },
+    {
+      "iteration": 2,
+      "uncached_input_plus_output": 39092,
+      "verdict": "FAIL"
+    },
+    {
+      "iteration": 3,
+      "uncached_input_plus_output": 43626,
+      "verdict": "PASS"
+    }
+  ],
+  "combined_measured_uncached_input_plus_output": 299653,
+  "budget": {
+    "export_triangles": 500,
+    "materials": 1,
+    "primitives": 1,
+    "max_images": 3,
+    "max_texture_side_px": 4096,
+    "file_bytes": 30000000
+  },
+  "scope": {
+    "target_application": "PC/consoles; engine unspecified",
+    "framing": "close framing 1024p",
+    "static_closed_exterior": true,
+    "runtime_requested": false,
+    "assisted_intake": true,
+    "previous_interrupted_run_excluded": true,
+    "paired_budget_control": false
+  },
+  "glb": {
+    "bytes": 14133524,
+    "sha256": "49b32a1c8e412f696735efcb9503d2c8fe2e1a62760f65e833d6edff423c60a2",
+    "scene_triangles": 500,
+    "unique_mesh_triangles": 500,
+    "exported_vertices": 708,
+    "imported_edges": 1104,
+    "meshes": 1,
+    "primitives": 1,
+    "materials": 1,
+    "embedded_images": 3,
+    "normal_maps": 1,
+    "metallic_roughness_maps": 1,
+    "color_maps": 1,
+    "image_side_px": 3072
+  },
+  "blend": {
+    "bytes": 14174007,
+    "sha256": "22082772c358ef1b534a4da60114859f1c2a8fb873ad47d98215c970e87ee46a",
+    "objects": 1,
+    "materials": 1,
+    "vertices": 314,
+    "edges": 799,
+    "faces": 500,
+    "triangles": 500,
+    "boundary_or_nonmanifold_edges": 98,
+    "modifiers": 0
+  },
+  "uv": {
+    "occupied_fraction_sampled": 0.7458,
+    "exact_positive_area_overlap_pairs": 0,
+    "global_anisotropy_p95": 1.165568,
+    "global_anisotropy_max": 1.16557,
+    "scope": "sampled occupancy and tolerance-based intersection; not fidelity certification"
+  },
+  "bake": {
+    "method": "Cycles selected-to-active tangent normals",
+    "source_geometry": "spatial low-surface-derived relief using raster displacement and analytic curves; independent high shape not established",
+    "high_evaluated_triangles": 3871950,
+    "low_evaluated_triangles": 500,
+    "normal_resolution_px": [
+      3072,
+      3072
+    ],
+    "normal_sha256": "c3a364dfc1e9633fcc099cee76d3440935fa7a097f613bfe401c2b553895627e",
+    "current_glb_normal_map_hash_match": true,
+    "geometry_transfer_scope": "spatial_shape_transfer",
+    "matched_low_triangles": 500,
+    "export_triangles_with_normal_map": 500,
+    "source_samples": 2000,
+    "source_samples_within_locked_distance": 2000,
+    "max_source_distance_observed_m": 0.00042987288907170296,
+    "max_source_distance_locked_m": 0.003,
+    "workspace_adapter": "batched BVH over all high triangles; crosschecked against Blender FromObject",
+    "source_fidelity_certified": false
+  },
+  "qa": {
+    "triangle_budget": "PASS",
+    "material_budget": "PASS",
+    "primitive_budget": "PASS",
+    "texture_side_budget": "PASS",
+    "image_count_budget": "PASS",
+    "byte_budget": "PASS",
+    "run_delivery_report": "ACCEPTED",
+    "run_fidelity": "PASS",
+    "run_uv": "PASS",
+    "run_bake": "PASS",
+    "external_strict_visual_fidelity": "PARTIAL",
+    "reviewed_final_paired_views": 6,
+    "paired_camera_calibrated": false,
+    "independent_review_rounds": [
+      "FAIL",
+      "FAIL",
+      "PASS"
+    ],
+    "contour_measurement_invoked": false,
+    "local_gate_populates_pass_match": true,
+    "flash_shoe_separate_locked_shape": false,
+    "runtime_game_engine": "NOT REQUESTED"
+  },
+  "control": {
+    "benchmark": 1,
+    "triangles": 222444,
+    "new_run": false,
+    "matched_budget": false
+  }
+}

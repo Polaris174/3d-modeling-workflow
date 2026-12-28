@@ -42,23 +42,23 @@ For games and mods, editing/VFX, product visualization, animation, and 3D printi
 
 ## Latest benchmark
 
-**[Benchmark 10 — 6.3-draft.12: 500 triangles, planar relief bake and UV correction](benchmarks/canon-ae1-500-draft12/README.md)**
+**[Benchmark 11 — 6.3-draft.13: 500 triangles, spatial relief bake and six-view acceptance](benchmarks/canon-ae1-500-draft13/README.md)**
 
 Input references: [original product photographs](https://www.gmcamera.com/product/used-canon-ae-1-35mm-slr-silver-camera-w-50mm-f-1-8-lens/) · 10 views selected from the Green Mountain Camera gallery.
 
-[![Benchmark 10: 498 triangles, meshes and original control](benchmarks/canon-ae1-500-draft12/assets/benchmark-summary.jpg)](benchmarks/canon-ae1-500-draft12/README.md)
+[![Benchmark 11: 500 triangles, meshes and original control](benchmarks/canon-ae1-500-draft13/assets/benchmark-summary.jpg)](benchmarks/canon-ae1-500-draft13/README.md)
 
-| Metric | Draft 12 | No-skill control |
+| Metric | Draft 13 | No-skill control |
 |---|---:|---:|
-| Triangles | 498 / 500 | 222,444 |
-| GLB materials / primitives / maps | 1 / 1 / 3 × 4K | — |
-| GLB size | 19.60 MB | 21.06 MB |
-| Wall time | 19:15 | 16:40 |
-| Uncached input + output (parent session) | 143,504 | 85,420 |
+| Triangles | 500 / 500 | 222,444 |
+| GLB materials / primitives / maps | 1 / 1 / 3 × 3072² | — |
+| GLB size | 14.13 MB | 21.06 MB |
+| Wall time | 26:04 | 16:40 |
+| Uncached input + output (parent session) | 174,553 | 85,420 |
 
-All agreed technical budgets passed; external visual fidelity is PARTIAL despite the run's ACCEPTED delivery verdict. Real planar relief baking and local UV improvement were measured; full high-poly 3D geometry transfer and complete view coverage were not established. The independent reviewer used another 34,056 uncached-input-plus-output tokens (combined 177,560). The unchanged control is not a new paired test, and the 500-triangle brief is different from earlier drafts. Runtime was not requested. Experimental draft, not the downloadable release.
+All agreed technical budgets passed. External visual fidelity is PARTIAL despite the run's ACCEPTED delivery verdict. Actual spatial relief transfer and six paired views were established, not independent high-poly source fidelity or camera-calibrated replica accuracy. Three independent reviews used another 125,100 uncached-input-plus-output tokens (combined 299,653). The intake contained implementation hints; the unchanged control is not a new paired test. Runtime was not requested. Experimental draft, not the downloadable release.
 
-[All ten benchmarks, version comparison and test conditions →](benchmarks/README.md)
+[All eleven benchmarks, version comparison and test conditions →](benchmarks/README.md)
 
 ## Optional tools
 
