@@ -6,14 +6,14 @@
 
 A practical Agent Skill for creating, adapting, and delivering 3D assets with AI. It guides reference research, geometry, UVs and materials, optimization, validation, and export. It is an instruction package, not a standalone mesh generator; creating model files requires a suitable 3D tool.
 
-[![Agent Skills](https://img.shields.io/badge/Agent%20Skills-compatible-37b5a2)](https://agentskills.io/specification) [![Blender](https://img.shields.io/badge/Blender-workflow-e87d0d)](https://www.blender.org/) [![Release](https://img.shields.io/badge/release-v6.2-0969da)](https://github.com/Polaris174/3d-modeling-workflow/releases)
+[![Agent Skills](https://img.shields.io/badge/Agent%20Skills-compatible-37b5a2)](https://agentskills.io/specification) [![Blender](https://img.shields.io/badge/Blender-workflow-e87d0d)](https://www.blender.org/) [![Release](https://img.shields.io/badge/release-v6.3-0969da)](https://github.com/Polaris174/3d-modeling-workflow/releases)
 
 ## Quick start
 
-**Downloadable release: [v6.2](https://github.com/Polaris174/3d-modeling-workflow/releases/tag/v6.2).** The benchmark section records experimental 6.3 drafts, not the released version.
+**Downloadable release: [v6.3](https://github.com/Polaris174/3d-modeling-workflow/releases/tag/v6.3).** The benchmark section records the development drafts. The final v6.3 changes passed focused regression and intake checks; a new full modeling benchmark of the release has not been run.
 
-1. Download one edition: [English ZIP](https://github.com/Polaris174/3d-modeling-workflow/releases/download/v6.2/3d-modeling-workflow-en.zip) · [Russian ZIP](https://github.com/Polaris174/3d-modeling-workflow/releases/download/v6.2/3d-modeling-workflow-ru.zip). The archives are self-contained and use the same skill name; install only one.
-2. Copy the inner `3d-modeling-workflow/` folder, including `references/`, into the skill directory supported by your agent. For Codex: `~/.agents/skills/` (Windows: `%USERPROFILE%\.agents\skills\`) or the project's `.agents/skills/`. Back up an existing version before replacing it.
+1. Download one edition: [English ZIP](https://github.com/Polaris174/3d-modeling-workflow/releases/download/v6.3/3d-modeling-workflow-en.zip) · [Russian ZIP](https://github.com/Polaris174/3d-modeling-workflow/releases/download/v6.3/3d-modeling-workflow-ru.zip). The archives are self-contained and use the same skill name; install only one.
+2. Copy the inner `3d-modeling-workflow/` folder, including `references/` and `scripts/`, into the skill directory supported by your agent. For Codex: `~/.agents/skills/` (Windows: `%USERPROFILE%\.agents\skills\`) or the project's `.agents/skills/`. Back up an existing version before replacing it.
 3. Open a new Codex session, invoke `$3d-modeling-workflow`, and attach your reference images if available.
 
 ```text
@@ -32,11 +32,11 @@ Designed for the [Agent Skills standard](https://agentskills.io/specification), 
 
 | Stage | What the agent does |
 |---|---|
-| Brief & research | Establish purpose, target software, formats, scope and dimensions. For a new detailed asset, request at least ten useful references unless a smaller set is agreed. |
-| Geometry | Block out the form; preserve meaningful silhouette and topology. |
-| UVs & materials | Use meaningful PBR maps for surface detail; use geometry for volume, contact and functional details. |
-| Adapt & optimize | Apply constraints appropriate to the asset's purpose. |
-| Verify & export | Inspect actual exports, re-import where possible, distinguish limitations from confirmed tests. |
+| Brief & research | Short numbered questions for missing decisions; target use/platform, framing, constraints, outputs and reference coverage. Research exact version, scale, shape and materials. |
+| Geometry | Study suitable human-made technical examples where available; lock distinctive shapes, profiles and openings. Use matched views and allocate geometry by visible contribution, not arbitrary detail. |
+| UVs & materials | Choose suitable UV/atlas/material budgets, measure stretch and check actual texture placement. Use real high-to-low baking when justified; distinguish spatial transfer from surface relief. |
+| Adapt & optimize | Optimize actual exports to target constraints: triangles, primitives, materials, texture memory, file size, or physical fit and deformation as appropriate. |
+| Verify & export | Compare current exports to locked reference views and separate local shape crops; measure agreed contours where applicable, use discrepancy-first independent review and executable delivery checks. Report unresolved deviations and untested runtime separately. |
 
 For games and mods, editing/VFX, product visualization, animation, and 3D printing. The scope and checks adapt to the intended use.
 
