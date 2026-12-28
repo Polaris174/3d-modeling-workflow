@@ -1,0 +1,21 @@
+{
+  "date":"2026-12-28",
+  "benchmark":10,
+  "skill":"6.3-draft.12",
+  "model":"GPT-6.3 Astra High",
+  "elapsed_seconds":1155.123,
+  "token_usage":{"input":7730974,"cached_input":7620130,"uncached_input":110844,"output":32660,"uncached_input_plus_output":143504,"total":7763634,"scope":"parent session; reviewer measured separately"},
+  "independent_reviewer_token_usage":{"input":193912,"cached_input":161979,"uncached_input":31933,"output":2123,"uncached_input_plus_output":34056,"total":196035},
+  "combined_measured_uncached_input_plus_output":177560,
+  "combined_cached_input":7782109,
+  "combined_total":7959669,
+  "budget":{"export_triangles":500,"materials":1,"primitives":1,"max_images":3,"max_texture_side_px":4096,"file_bytes":30000000},
+  "scope":{"target_application":"PC/consoles; engine unspecified","framing":"close framing at 1024p","static_closed_exterior":true,"runtime_requested":false,"paired_budget_control":false},
+  "glb":{"bytes":19600664,"sha256":"8f776e01157656b48a91f659f724f9ffd895b80eecc0534990ce79667b5995cf","scene_triangles":498,"unique_mesh_triangles":498,"exported_vertices":630,"meshes":1,"primitives":1,"materials":1,"embedded_images":3,"normal_maps":1,"metallic_roughness_maps":1,"color_maps":1,"min_image_side_px":4096,"max_image_side_px":4096,"duplicate_faces":0},
+  "blend":{"bytes":19566623,"sha256":"dc36e957095912b211ef965053742233351da4e4a3fa1862c71d95dd01e5d380","vertices":316,"triangles":498,"named_vertex_groups":13},
+  "triangle_distribution":{"FD50":214,"body_prism":100,"timer_shutter_rewind":96,"remaining_details":88},
+  "uv":{"occupied_fraction_sampled":0.697296,"grid":256,"occupied_cells":45698,"multiply_covered_cells":0,"exact_overlap_pairs":0,"global_anisotropy_p95":1.101182,"global_anisotropy_max":1.664201,"local_annulus_ratio_approx":1.021,"local_bevel_ratio_approx":1.101,"previous_draft11_local_rim_ratio_approx":2.253,"scope":"Local distortion measurement; not a whole-model fidelity verdict."},
+  "bake":{"method":"Cycles selected-to-active tangent normals","source_geometry":"flattened atlas detailed relief panels, not complete high-poly 3D shape","high_evaluated_triangles":4051234,"low_evaluated_triangles":498,"normal_resolution_px":[4096,4096],"normal_sha256":"489467b31b5d87d250290659df1264a3a4884be1cf849e91579cf387ab5994d8","current_glb_normal_map_hash_match":true,"geometry_transfer_scope":"PLANAR_RELIEF","complete_3d_high_to_low_bake":"NOT RUN"},
+  "qa":{"triangle_budget":"PASS","material_budget":"PASS","primitive_budget":"PASS","texture_side_budget":"PASS","image_count_budget":"PASS","byte_budget":"PASS","run_delivery_report":"ACCEPTED","run_fidelity":"PASS","run_uv":"PASS","run_bake":"PASS","external_strict_visual_fidelity":"PARTIAL","reviewed_final_paired_views":5,"missing_opposite_side_view":true,"runtime_game_engine":"NOT REQUESTED","reported_analogue_triangles":[676,10168],"sculta":"EVIDENCED"},
+  "control":{"benchmark":1,"triangles":222444,"new_run":false,"matched_budget":false}
+}
