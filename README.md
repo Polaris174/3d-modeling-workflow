@@ -42,23 +42,23 @@ For games and mods, editing/VFX, product visualization, animation, and 3D printi
 
 ## Latest benchmark
 
-**[Benchmark 08 — 6.3-draft.10: 5K budget, single atlas and real analogue study](benchmarks/canon-ae1-5k-draft10/README.md)**
+**[Benchmark 09 — 6.3-draft.11: 1K game-ready brief and atlas efficiency](benchmarks/canon-ae1-1k-draft11/README.md)**
 
 Input references: [original product photographs](https://www.gmcamera.com/product/used-canon-ae-1-35mm-slr-silver-camera-w-50mm-f-1-8-lens/) · 10 views selected from the Green Mountain Camera gallery.
 
-[![Benchmark 08: 4,998 triangles, meshes and original control](benchmarks/canon-ae1-5k-draft10/assets/benchmark-summary.jpg)](benchmarks/canon-ae1-5k-draft10/README.md)
+[![Benchmark 09: 1,000 triangles, meshes and original control](benchmarks/canon-ae1-1k-draft11/assets/benchmark-summary.jpg)](benchmarks/canon-ae1-1k-draft11/README.md)
 
-| Metric | Draft 10 | No-skill control |
+| Metric | Draft 11 | No-skill control |
 |---|---:|---:|
-| Triangles | 4,998 / 5,000 | 222,444 |
-| GLB materials / primitives / maps | 1 / 1 / 3 × 2K | — |
-| GLB size | 13.39 MB | 21.06 MB |
-| Wall time | 18:14 | 16:40 |
-| Uncached input + output (parent session) | 154,090 | 85,420 |
+| Triangles | 1,000 / 1,000 | 222,444 |
+| GLB materials / primitives / maps | 1 / 1 / 3 × 4K | — |
+| GLB size | 17.59 MB | 21.06 MB |
+| Wall time | 15:53 | 16:40 |
+| Uncached input + output (parent session) | 135,644 | 85,420 |
 
-All agreed technical budgets passed; external visual fidelity did not. The independent reviewer used another 44,329 uncached-input-plus-output tokens (combined 198,419). The unchanged control is not a new paired test. Draft 9 and Draft 10 have different material and texture requirements; technical improvements alone do not establish greater fidelity. Experimental draft, not the downloadable release.
+All agreed technical budgets passed; external strict visual fidelity did not. The independent reviewer used another 60,914 uncached-input-plus-output tokens (combined 196,558). The unchanged control is not a new paired test. Draft 11 uses a different game-ready brief and higher texture ceiling; actual target-game-engine performance was not tested. Experimental draft, not the downloadable release.
 
-[All eight benchmarks, version comparison and test conditions →](benchmarks/README.md)
+[All nine benchmarks, version comparison and test conditions →](benchmarks/README.md)
 
 ## Optional tools
 

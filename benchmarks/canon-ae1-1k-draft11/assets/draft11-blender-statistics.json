@@ -1,0 +1,11 @@
+{
+  "scope": "Measured on a clean Blender GLB import before any visualization-only modifications; not UI screenshot or runtime result",
+  "source": "Canon_AE1.glb",
+  "sha256": "027bc327446414b034d880054d873e6fcc62ad95b85cdb797990c464abc4ca5f",
+  "blender_version": "4.5.18 LTS",
+  "object_count": 1,
+  "vertices": 1341,
+  "edges": 2170,
+  "faces": 1000,
+  "triangles": 1000
+}

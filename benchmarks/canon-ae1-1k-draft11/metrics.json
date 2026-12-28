@@ -1,0 +1,20 @@
+{
+  "date":"2026-12-28",
+  "benchmark":9,
+  "skill":"6.3-draft.11",
+  "model":"GPT-6.3 Astra High",
+  "elapsed_seconds":952.541,
+  "token_usage":{"input":6169723,"cached_input":6065838,"uncached_input":103885,"output":31759,"uncached_input_plus_output":135644,"total":6201482,"scope":"parent session; reviewer measured separately"},
+  "independent_reviewer_token_usage":{"input":874971,"cached_input":818063,"uncached_input":56908,"output":4006,"uncached_input_plus_output":60914,"total":878977},
+  "combined_measured_uncached_input_plus_output":196558,
+  "combined_cached_input":6883901,
+  "combined_total":7080459,
+  "budget":{"export_triangles":1000,"materials":1,"primitives":1,"max_texture_side_px":4096,"file_bytes":30000000},
+  "scope":{"target_application":"PC game; engine unspecified","framing":"whole object from all sides up to 1024p","static_closed_exterior":true,"separate_body_and_lens_in_blend":true,"paired_budget_control":false},
+  "glb":{"bytes":17593648,"sha256":"027bc327446414b034d880054d873e6fcc62ad95b85cdb797990c464abc4ca5f","scene_triangles":1000,"unique_mesh_triangles":1000,"exported_vertices":1341,"meshes":1,"primitives":1,"materials":1,"embedded_images":3,"normal_maps":1,"metallic_roughness_maps":1,"color_maps":1,"min_image_side_px":4096,"max_image_side_px":4096,"duplicate_faces":0},
+  "blend":{"bytes":17534654,"sha256":"13b52c43a064e8e206670b30b831bdf6caca2152628945fab1ab605fff8e0058","meshes":22,"vertices":577,"faces":482,"raw_triangles":1000,"evaluated_triangles":1000},
+  "triangle_distribution":{"FD50":458,"top_controls":170,"other":372,"front_rim_segments":23},
+  "uv":{"recorded_atlas_area_percent":66.179,"overlapping_pixels":0,"lens_front_rim_area_ratio":0.444,"approx_radial_stretch":2.25,"blend_to_glb_mapping_preserved":true,"scope":"Local distortion can exist without overlap; macroscope exceeds intended full-object framing."},
+  "qa":{"triangle_budget":"PASS","material_budget":"PASS","primitive_budget":"PASS","texture_side_budget":"PASS","byte_budget":"PASS","external_strict_visual_fidelity":"FAIL","runtime_game_engine":"NOT RUN","target_performance":"NOT RUN","high_to_low_bake":"NOT RUN","normal_generation":"procedural height-derived","independent_review_current_six_views_and_export_hash":"EVIDENCED","critical_gate":"SKIPPED","candidate_bound_evidence_packet":"SKIPPED","reported_analogue_triangles":[676,10168],"sculta":"EVIDENCED","context_mode":"EVIDENCED"},
+  "control":{"benchmark":1,"triangles":222444,"new_run":false,"matched_budget":false}
+}
