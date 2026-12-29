@@ -1,32 +1,38 @@
-<p align="center"><img src="assets/workflow-banner.svg" alt="3D Modeling Workflow" width="100%"></p>
+<h1 align="center"><img src="assets/workflow-banner.svg" alt="3D Modeling Workflow" width="100%"></h1>
 
-# 3D Modeling Workflow
+<p align="center"><a href="https://github.com/Polaris174/3d-modeling-workflow/releases/download/v6.3/3d-modeling-workflow-en.zip"><b>Download EN ↓</b></a> &nbsp; · &nbsp; <a href="https://github.com/Polaris174/3d-modeling-workflow/releases/download/v6.3/3d-modeling-workflow-ru.zip"><b>Скачать RU ↓</b></a> &nbsp; · &nbsp; <a href="https://github.com/Polaris174/3d-modeling-workflow/releases/tag/v6.3">v6.3</a> &nbsp; · &nbsp; <a href="README.ru.md">Русский</a></p>
 
-**English** · [Русский](README.ru.md)
+**Give your AI agent a triangle budget, reference photos and an export format.** 3D Modeling Workflow guides the agent through modeling, UVs and texturing, then asks it to reopen the export and check what actually shipped.
 
-A practical Agent Skill for creating, adapting, and delivering 3D assets with AI. It guides reference research, geometry, UVs and materials, optimization, validation, and export. It is an instruction package, not a standalone mesh generator; creating model files requires a suitable 3D tool.
+The skill runs inside a compatible agent. To create files, the agent needs access to a 3D tool. **Tested with Codex and Blender.**
 
-[![Agent Skills](https://img.shields.io/badge/Agent%20Skills-compatible-37b5a2)](https://agentskills.io/specification) [![Blender](https://img.shields.io/badge/Blender-workflow-e87d0d)](https://www.blender.org/) [![Release](https://img.shields.io/badge/release-v6.3-0969da)](https://github.com/Polaris174/3d-modeling-workflow/releases)
+## Canon AE-1 in 500 triangles
 
-## Quick start
+Can a game prop keep its silhouette on a tight budget? In [benchmark 11](benchmarks/canon-ae1-500-draft13/README.md), the experimental **6.3-draft.13** export met the 500-triangle limit with one material. The camera matched the reference photos only partially.
 
-**Downloadable release: [v6.3](https://github.com/Polaris174/3d-modeling-workflow/releases/tag/v6.3).** The benchmark section records the development drafts. The final v6.3 changes passed focused regression and intake checks; a new full modeling benchmark of the release has not been run.
+[![Benchmark 11: 500 triangles, meshes and original control](benchmarks/canon-ae1-500-draft13/assets/benchmark-summary.jpg)](benchmarks/canon-ae1-500-draft13/README.md)
 
-1. Download one edition: [English ZIP](https://github.com/Polaris174/3d-modeling-workflow/releases/download/v6.3/3d-modeling-workflow-en.zip) · [Russian ZIP](https://github.com/Polaris174/3d-modeling-workflow/releases/download/v6.3/3d-modeling-workflow-ru.zip). The archives are self-contained and use the same skill name; install only one.
-2. Copy the inner `3d-modeling-workflow/` folder, including `references/` and `scripts/`, into the skill directory supported by your agent. For Codex: `~/.agents/skills/` (Windows: `%USERPROFILE%\.agents\skills\`) or the project's `.agents/skills/`. Back up an existing version before replacing it.
-3. Open a new Codex session, invoke `$3d-modeling-workflow`, and attach your reference images if available.
+The earlier control used 222,444 triangles. The runs had different conditions. The downloadable v6.3 has yet to complete a full modeling benchmark.
+
+## Get started with Codex
+
+1. **Download one ZIP** using the links above. Both languages use the same folder name. Back up any existing installation.
+2. **Extract the entire `3d-modeling-workflow/` folder** into one of the locations below. Keep `SKILL.md`, `references/` and `scripts/` together.
+3. **Start a new session** with access to Blender. Attach your photos if available and try this prompt.
+
+| Installation | Destination |
+|---|---|
+| Windows | `%USERPROFILE%\.agents\skills\` |
+| macOS / Linux | `~/.agents/skills/` |
+| Project only | `.agents/skills/` |
 
 ```text
 $3d-modeling-workflow
-Create a realistic vintage microphone for a close-up video edit.
-I need a BLEND source and a GLB export.
+Create a vintage microphone for a PC game. Keep the GLB under 1,000 triangles.
+Deliver the editable BLEND and the GLB. Report the exported triangle count.
 ```
 
 [English source](editions/en/3d-modeling-workflow/) · [Russian source](3d-modeling-workflow/) · [Example prompts](examples.md) · [Changelog](CHANGELOG.md)
-
-## Compatibility
-
-Designed for the [Agent Skills standard](https://agentskills.io/specification), not a particular AI model. The modeling workflow has been tested in Codex with Blender; other compatible agents (such as Claude Code) require their own installation and authorized modeling tools and have not yet been benchmarked.
 
 ## How it works
 
@@ -40,13 +46,9 @@ Designed for the [Agent Skills standard](https://agentskills.io/specification), 
 
 For games and mods, editing/VFX, product visualization, animation, and 3D printing. The scope and checks adapt to the intended use.
 
-## Latest benchmark
-
-**[Benchmark 11 — 6.3-draft.13: 500 triangles, spatial relief bake and six-view acceptance](benchmarks/canon-ae1-500-draft13/README.md)**
+## Benchmark 11 · Results and limitations
 
 Input references: [original product photographs](https://www.gmcamera.com/product/used-canon-ae-1-35mm-slr-silver-camera-w-50mm-f-1-8-lens/) · 10 views selected from the Green Mountain Camera gallery.
-
-[![Benchmark 11: 500 triangles, meshes and original control](benchmarks/canon-ae1-500-draft13/assets/benchmark-summary.jpg)](benchmarks/canon-ae1-500-draft13/README.md)
 
 | Metric | Draft 13 | No-skill control |
 |---|---:|---:|
@@ -56,9 +58,20 @@ Input references: [original product photographs](https://www.gmcamera.com/produc
 | Wall time | 26:04 | 16:40 |
 | Uncached input + output (parent session) | 174,553 | 85,420 |
 
-All agreed technical budgets passed. External visual fidelity is PARTIAL despite the run's ACCEPTED delivery verdict. Actual spatial relief transfer and six paired views were established, not independent high-poly source fidelity or camera-calibrated replica accuracy. Three independent reviews used another 125,100 uncached-input-plus-output tokens (combined 299,653). The intake contained implementation hints; the unchanged control is not a new paired test. Runtime was not requested. Experimental draft, not the downloadable release.
+<details>
+<summary>Test conditions, review costs and release checks</summary>
+
+All agreed technical budgets passed. External visual fidelity is PARTIAL despite the run's ACCEPTED delivery verdict. Actual spatial relief transfer and six paired views were established, not independent high-poly source fidelity or camera-calibrated replica accuracy. Three independent reviews used another 125,100 uncached-input-plus-output tokens (combined 299,653). The intake contained implementation hints; the unchanged control is not a new paired test. Runtime was not requested.
+
+The benchmark section records the development drafts. The final v6.3 changes passed focused regression and intake checks; a new full modeling benchmark of the release has not been run.
+
+</details>
 
 [All eleven benchmarks, version comparison and test conditions →](benchmarks/README.md)
+
+## Compatibility
+
+Designed for the [Agent Skills standard](https://agentskills.io/specification), not a particular AI model. The modeling workflow has been tested in Codex with Blender; other compatible agents (such as Claude Code) require their own installation and authorized modeling tools and have not yet been benchmarked.
 
 ## Optional tools
 
@@ -66,4 +79,4 @@ All agreed technical budgets passed. External visual fidelity is PARTIAL despite
 
 ## Format and attribution
 
-Packaged according to the [Agent Skills specification](https://agentskills.io/specification). Developed with AI assistance from practical 3D asset work. The installable packages contain only the workflow and five references for each language. [MIT License](LICENSE) for the original skill, code and documentation by Polaris174; [third-party and benchmark imagery exclusions](NOTICE.md). Contributions are welcome: fork the repository, propose changes via pull requests, and include reproducible evidence for claimed improvements.
+Developed with AI assistance by Polaris174. [MIT License](LICENSE) for the original skill, code and documentation by Polaris174. [Third-party and benchmark imagery exclusions](NOTICE.md). Contributions are welcome: fork the repository, propose changes via pull requests, and include reproducible evidence for claimed improvements.
