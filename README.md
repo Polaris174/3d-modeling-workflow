@@ -2,11 +2,31 @@
 
 <p align="center"><a href="https://github.com/Polaris174/3d-modeling-workflow/releases/download/v6.3/3d-modeling-workflow-en.zip"><b>Download EN ↓</b></a> &nbsp; · &nbsp; <a href="https://github.com/Polaris174/3d-modeling-workflow/releases/download/v6.3/3d-modeling-workflow-ru.zip"><b>Скачать RU ↓</b></a> &nbsp; · &nbsp; <a href="https://github.com/Polaris174/3d-modeling-workflow/releases/tag/v6.3">v6.3</a> &nbsp; · &nbsp; <a href="README.ru.md">Русский</a></p>
 
+**3D Modeling Workflow** helps an AI agent ask for missing requirements, build the asset and check the exported file. Tested with Codex and Blender. The agent needs access to a 3D tool.
+
+
+[Quick start](#get-started-with-codex) · [Prompt examples](#what-to-ask-the-agent) · [FAQ](#faq)
+
 ## [Benchmark 12 · Shure Super 55 Deluxe](benchmarks/shure-super-55-v6.3/README.md)
 
-**“Make a 3D model of this microphone from the photos.”** Three fresh chats got the same ten photos. Two agents built tilting microphones. Workflow 6.3 asked five questions and learned that a static game prop under a 5,000-triangle cap would do.
+**“Make a 3D model of this microphone from the photos.”** Three chats got the same ten photos. Watch what happens when the agent asks where the model will be used.
 
 [![Five questions, three rotating microphones, mesh density, lettering and normal maps](benchmarks/shure-super-55-v6.3/assets/demo-en.gif)](benchmarks/shure-super-55-v6.3/README.md)
+
+### How to read the demo
+
+The three columns show separate chats. Only **Workflow 6.3** asked about the intended use and learned that a static game prop with a limit of 5,000 triangles was needed. It exported **4,996 triangles**.
+
+- **No 3D skills** — the agent was told to use its own scripts and standard tools.
+- **Blender skills** — specialist skills were available for modeling, materials and export. The agent chose its own budget.
+- **Workflow 6.3** — the agent used the skill in this repository to clarify the brief and check the export.
+
+Both other agents built tilting heads. Neither received the game budget, so this test compares how the agents gathered requirements. It cannot tell us which would optimize best under the same limit.
+
+**Reference accuracy.** The model on the left has 451,710 triangles, yet its black handle plate is nearly rectangular. The plate in the photo tapers toward the base. The agent estimated a height of 176.4 mm, compared with 188 mm in the [Shure drawing](https://pubs.shure.com/view/guide/Super-55/en-US.pdf). Mesh density alone does not guarantee a close match.
+
+<details>
+<summary>Compare all three GLB exports</summary>
 
 | GLB | No 3D skills | Blender skills | Workflow 6.3 |
 |---|---:|---:|---:|
@@ -19,17 +39,14 @@
 | Height (mm) | 176.4 | 188 | 188 |
 | Head | Tilting | Tilting | Static |
 
-Only the agent that asked received the limit. The comparison shows how questions changed the brief. The three runs had different constraints, so their triangle counts cannot isolate optimization performance.
+</details>
 
 [Test conditions and texture audit](benchmarks/shure-super-55-v6.3/README.md) · [All 12 benchmarks](benchmarks/README.md) · [Canon AE-1 · № 11](benchmarks/canon-ae1-500-draft13/README.md)
-
-**3D Modeling Workflow** helps an AI agent ask for missing requirements, build the asset and check the exported file. Tested with Codex and Blender. The agent needs access to a 3D tool.
 
 ## Get started with Codex
 
 1. **Download one ZIP** using the links above. Both languages use the same folder name. Back up any existing installation.
 2. **Extract the entire `3d-modeling-workflow/` folder** into one of the locations below. Keep `SKILL.md`, `references/` and `scripts/` together.
-3. **Start a new session** with access to Blender. Attach your photos if available and try this prompt.
 
 | Installation | Destination |
 |---|---|
@@ -37,13 +54,81 @@ Only the agent that asked received the limit. The comparison shows how questions
 | macOS / Linux | `~/.agents/skills/` |
 | Project only | `.agents/skills/` |
 
+3. **Open a new Codex session** with access to Blender. Attach your reference photos if you have them. Start with one of the prompts below.
+
+## What to ask the agent
+
+Give the agent the constraints you already know. If you are unsure about the rest, ask it to suggest settings.
+
+**Game prop**
+
 ```text
 $3d-modeling-workflow
-Create a vintage microphone for a PC game. Keep the GLB under 1,000 triangles.
-Deliver the editable BLEND and the GLB. Report the exported triangle count.
+Make a microphone for a PC game from these photos.
+Players can inspect it from all sides. Keep the GLB at or below 5,000 triangles.
+```
+
+**Video editing**
+
+```text
+$3d-modeling-workflow
+Model this microphone for a slow close-up in a 4K video.
+I need an editable Blender scene and a head that tilts on its hinge.
+```
+
+**3D printing**
+
+```text
+$3d-modeling-workflow
+Make a 12 cm tall display model of this microphone for FDM printing.
+I need an STL. Help me choose wall thickness and decide where to split the model.
 ```
 
 [English source](editions/en/3d-modeling-workflow/) · [Russian source](3d-modeling-workflow/) · [Example prompts](examples.md) · [Changelog](CHANGELOG.md)
+
+## FAQ
+
+<details>
+<summary>Where do I install this?</summary>
+
+Install the skill in your AI agent. In Codex, check that the extracted path ends in `3d-modeling-workflow/SKILL.md`. Blender runs separately.
+
+</details>
+
+<details>
+<summary>Do I need MCP or any other skills?</summary>
+
+MCP is optional. The agent needs a way to control a 3D tool, such as running Blender from the command line. The extra Blender skills in the demo are optional.
+
+</details>
+
+<details>
+<summary>Will the agent always ask five questions?</summary>
+
+It asks about missing decisions. A complete brief may need no follow-up. If you do not know a triangle budget, describe the platform and how close the viewer gets.
+
+</details>
+
+<details>
+<summary>Do I need ten photos?</summary>
+
+Ten was the input for this test. Start with clear views of the same version from the front, back and sides. Include close-ups of distinctive parts and one known dimension when possible.
+
+</details>
+
+<details>
+<summary>Can I use a game model for printing?</summary>
+
+A game mesh can contain open surfaces and details drawn in textures. For printing, request real dimensions, solid geometry and checks for wall thickness and fit.
+
+</details>
+
+<details>
+<summary>Does a successful export guarantee performance?</summary>
+
+No. Check the asset in your target application. The microphone was reimported into Blender and was not tested in a game engine.
+
+</details>
 
 ## How it works
 
