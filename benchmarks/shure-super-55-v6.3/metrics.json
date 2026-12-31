@@ -11,7 +11,8 @@
     "embedded_images": 4,
     "glb_sha256": "20430e07724133046174fa57cf9899ec62602c719cd990eadf853700bdfd5acd",
     "questions": 0,
-    "provided_triangle_limit": null
+    "provided_triangle_limit": null,
+    "mesh_objects": 136
   },
   "workflow_6_3": {
     "triangles": 4996,
@@ -25,6 +26,22 @@
     "embedded_images": 3,
     "glb_sha256": "65d2fe11e234cf5c0fa3f4b18b7283f9c0decd079d819b0494926c324ae5d041",
     "questions": 5,
-    "provided_triangle_limit": 5000
+    "provided_triangle_limit": 5000,
+    "mesh_objects": 1
+  },
+  "without_3d_skills": {
+    "triangles": 451710,
+    "bytes": 11050504,
+    "dimensions_mm": [
+      52.6,
+      52.68,
+      176.4
+    ],
+    "materials": 10,
+    "embedded_images": 3,
+    "glb_sha256": "55e0a30ae4775c4f1bb5f0e2017c4297d904279316b4ee04a91a6e05950672e8",
+    "questions": 0,
+    "provided_triangle_limit": null,
+    "mesh_objects": 120
   }
 }

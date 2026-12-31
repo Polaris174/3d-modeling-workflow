@@ -4,20 +4,22 @@
 
 ## [Benchmark 12 · Shure Super 55 Deluxe](benchmarks/shure-super-55-v6.3/README.md)
 
-**“Make a 3D model of this microphone from the photos.”** The agent using Workflow 6.3 asked five questions and learned the game asset had a 5,000-triangle limit. The other agent chose a tilting head and its own budget.
+**“Make a 3D model of this microphone from the photos.”** Three fresh chats got the same ten photos. Two agents built tilting microphones. Workflow 6.3 asked five questions and learned that a static game prop under a 5,000-triangle cap would do.
 
-[![Five questions, two rotating Blender models, wireframes, labels and normal maps](benchmarks/shure-super-55-v6.3/assets/demo-en.gif)](benchmarks/shure-super-55-v6.3/README.md)
+[![Five questions, three rotating microphones, mesh density, lettering and normal maps](benchmarks/shure-super-55-v6.3/assets/demo-en.gif)](benchmarks/shure-super-55-v6.3/README.md)
 
-| GLB | Without Workflow | With Workflow 6.3 |
-|---|---:|---:|
-| Questions before modeling | 0 | 5 |
-| Triangles | 207,956 | **4,996** |
-| Materials | 8 | 1 |
-| Embedded images | 4 | 3 × 2048² |
-| File size | 11.39 MB | 6.08 MB |
-| Head | Tilting | Static |
+| GLB | No 3D skills | Blender skills | Workflow 6.3 |
+|---|---:|---:|---:|
+| Questions before modeling | 0 | 0 | 5 |
+| Triangles | 451,710 | 207,956 | **4,996** |
+| Mesh objects | 120 | 136 | 1 |
+| Materials | 10 | 8 | 1 |
+| Embedded images | 3 | 4 | 3 |
+| Size (MB) | 11.05 | 11.39 | 6.08 |
+| Height (mm) | 176.4 | 188 | 188 |
+| Head | Tilting | Tilting | Static |
 
-Only the agent that asked received the limit. Other Blender skills were available in both chats. This pair illustrates how asking questions changed the brief. It cannot isolate optimization performance under equal constraints.
+Only the agent that asked received the limit. The comparison shows how questions changed the brief. The three runs had different constraints, so their triangle counts cannot isolate optimization performance.
 
 [Test conditions and texture audit](benchmarks/shure-super-55-v6.3/README.md) · [All 12 benchmarks](benchmarks/README.md) · [Canon AE-1 · № 11](benchmarks/canon-ae1-500-draft13/README.md)
 
