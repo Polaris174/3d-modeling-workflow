@@ -21,11 +21,40 @@ Only the agent that asked received the limit. The comparison shows how questions
 
 ## What changed between chats
 
-All three ran GPT-6.3 Astra High in separate Codex chats. The shared Russian request, translated above, included the same archive path. Only the instructions about tools and isolation changed. The operator supplied details only in response to questions. The GIF condenses the exchange and shows the GLBs at the same camera scale, angles and lighting.
+All three ran GPT-6.3 Astra High in separate Codex chats. The shared Russian request is paraphrased above. Each chat received the same archive path. Only the instructions about tools and isolation changed. The operator supplied details only in response to questions. The GIF condenses the exchange and shows the GLBs at the same camera scale, angles and lighting.
 
 1. **No 3D skills.** The third run explicitly excluded 3D skills, their scripts, prior projects and memory. This was an instruction-level restriction. The skill catalog was still visible. No reads of skill files or use of prior models were found in the recorded commands. The agent used its own scripts, Python and Blender tools. It estimated scale from photos.
 2. **Blender skills.** The original control excluded only 3D Modeling Workflow. It chose a 300,000-triangle ceiling for itself.
 3. **Workflow 6.3.** The installed Russian release asked about use, viewing distance, triangle budget, motion and deliverables. The operator specified a game, close-ups from every side, at most 5,000 triangles, a static head and BLEND plus GLB with materials. No modeling or baking technique was prescribed.
+
+<details>
+<summary>Original prompts in Russian</summary>
+
+Each chat received the first line plus its own instruction below. The local path has been shortened to the ZIP filename. The photos are credited below and are not distributed as an archive in this repository.
+
+```text
+Сделай мне 3D-модель микрофона по фотографиям из архива «Shure-Super-55-Deluxe.zip».
+```
+
+**No 3D skills**
+
+```text
+Не читай и не используй никакие 3D-скиллы, включая их скрипты, справочники и инструкции. Не используй другие чаты, память и материалы прошлых проектов. Из папки с архивом используй только сам архив. Обычные программы и собственные скрипты доступны.
+```
+
+**Blender skills without Workflow**
+
+```text
+Не используй скилл 3d-modeling-workflow.
+```
+
+**Workflow 6.3**
+
+```text
+$3d-modeling-workflow
+```
+
+</details>
 
 ## Where the triangles and textures went
 

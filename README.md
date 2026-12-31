@@ -48,6 +48,8 @@ On the Workflow microphone, the grille slots and connector openings are modeled 
 
 ## Get started with Codex
 
+The ZIP contains the skill, its reference guides and scripts. Install Blender separately and make sure Codex can launch it or connect to it.
+
 1. **Download one ZIP** using the links above. Both languages use the same folder name. Back up any existing installation.
 2. **Extract the entire `3d-modeling-workflow/` folder** into one of the locations below. Keep `SKILL.md`, `references/` and `scripts/` together.
 
