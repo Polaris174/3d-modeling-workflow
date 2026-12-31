@@ -1,0 +1,30 @@
+{
+  "without_workflow": {
+    "triangles": 207956,
+    "bytes": 11392120,
+    "dimensions_mm": [
+      55.6,
+      78.24,
+      188.0
+    ],
+    "materials": 8,
+    "embedded_images": 4,
+    "glb_sha256": "20430e07724133046174fa57cf9899ec62602c719cd990eadf853700bdfd5acd",
+    "questions": 0,
+    "provided_triangle_limit": null
+  },
+  "workflow_6_3": {
+    "triangles": 4996,
+    "bytes": 6082060,
+    "dimensions_mm": [
+      55.6,
+      77.8,
+      188.02
+    ],
+    "materials": 1,
+    "embedded_images": 3,
+    "glb_sha256": "65d2fe11e234cf5c0fa3f4b18b7283f9c0decd079d819b0494926c324ae5d041",
+    "questions": 5,
+    "provided_triangle_limit": 5000
+  }
+}

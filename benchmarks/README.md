@@ -2,10 +2,12 @@
 
 **English** · [Русский](README.ru.md) · [Project](../README.md)
 
-Newest first. Experimental skill drafts are evaluated separately from the downloadable release. The original no-skill model is reused unchanged as a visual reference in later tests.
+Test 12 uses release v6.3 and a fresh control. Tests 01–11 cover development drafts of the Canon AE-1 workflow and share the original camera control.
 
-| Test | Skill draft | Export ceiling | Export triangles | Geometry budget | Reference fidelity | Uncached input + output |
+| Test | Skill version | Export ceiling | Export triangles | Geometry budget | Reference fidelity | Uncached input + output |
 |---|---|---:|---:|---|---|---:|
+| [12 — Shure Super 55](shure-super-55-v6.3/README.md) | 6.3 | 5,000 | 4,996 | PASS | PASS (delivery review) | — |
+| [12 — without Workflow](shure-super-55-v6.3/README.md) | — | — | 207,956 | N/A | — | — |
 | [11 — 500-triangle budget, spatial relief bake](canon-ae1-500-draft13/README.md) | 6.3-draft.13 | 500 | 500 | PASS | PARTIAL | 174,553 |
 | [10 — 500-triangle budget, relief bake](canon-ae1-500-draft12/README.md) | 6.3-draft.12 | 500 | 498 | PASS | PARTIAL | 143,504 |
 | [09 — 1K game-ready brief](canon-ae1-1k-draft11/README.md) | 6.3-draft.11 | 1,000 | 1,000 | PASS | FAIL | 135,644 |

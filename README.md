@@ -2,17 +2,26 @@
 
 <p align="center"><a href="https://github.com/Polaris174/3d-modeling-workflow/releases/download/v6.3/3d-modeling-workflow-en.zip"><b>Download EN ↓</b></a> &nbsp; · &nbsp; <a href="https://github.com/Polaris174/3d-modeling-workflow/releases/download/v6.3/3d-modeling-workflow-ru.zip"><b>Скачать RU ↓</b></a> &nbsp; · &nbsp; <a href="https://github.com/Polaris174/3d-modeling-workflow/releases/tag/v6.3">v6.3</a> &nbsp; · &nbsp; <a href="README.ru.md">Русский</a></p>
 
-**Give your AI agent a triangle budget, reference photos and an export format.** 3D Modeling Workflow guides the agent through modeling, UVs and texturing, then asks it to reopen the export and check what actually shipped.
+## [Benchmark 12 · Shure Super 55 Deluxe](benchmarks/shure-super-55-v6.3/README.md)
 
-The skill runs inside a compatible agent. To create files, the agent needs access to a 3D tool. **Tested with Codex and Blender.**
+**“Make a 3D model of this microphone from the photos.”** The agent using Workflow 6.3 asked five questions and learned the game asset had a 5,000-triangle limit. The other agent chose a tilting head and its own budget.
 
-## Canon AE-1 in 500 triangles
+[![Five questions, two rotating Blender models, wireframes, labels and normal maps](benchmarks/shure-super-55-v6.3/assets/demo-en.gif)](benchmarks/shure-super-55-v6.3/README.md)
 
-Can a game prop keep its silhouette on a tight budget? In [benchmark 11](benchmarks/canon-ae1-500-draft13/README.md), the experimental **6.3-draft.13** export met the 500-triangle limit with one material. The camera matched the reference photos only partially.
+| GLB | Without Workflow | With Workflow 6.3 |
+|---|---:|---:|
+| Questions before modeling | 0 | 5 |
+| Triangles | 207,956 | **4,996** |
+| Materials | 8 | 1 |
+| Embedded images | 4 | 3 × 2048² |
+| File size | 11.39 MB | 6.08 MB |
+| Head | Tilting | Static |
 
-[![Benchmark 11: 500 triangles, meshes and original control](benchmarks/canon-ae1-500-draft13/assets/benchmark-summary.jpg)](benchmarks/canon-ae1-500-draft13/README.md)
+Only the agent that asked received the limit. Other Blender skills were available in both chats. This pair illustrates how asking questions changed the brief. It cannot isolate optimization performance under equal constraints.
 
-The earlier control used 222,444 triangles. The runs had different conditions. The downloadable v6.3 has yet to complete a full modeling benchmark.
+[Test conditions and texture audit](benchmarks/shure-super-55-v6.3/README.md) · [All 12 benchmarks](benchmarks/README.md) · [Canon AE-1 · № 11](benchmarks/canon-ae1-500-draft13/README.md)
+
+**3D Modeling Workflow** helps an AI agent ask for missing requirements, build the asset and check the exported file. Tested with Codex and Blender. The agent needs access to a 3D tool.
 
 ## Get started with Codex
 
@@ -45,29 +54,6 @@ Deliver the editable BLEND and the GLB. Report the exported triangle count.
 | Verify & export | Compare current exports to locked reference views and separate local shape crops; measure agreed contours where applicable, use discrepancy-first independent review and executable delivery checks. Report unresolved deviations and untested runtime separately. |
 
 For games and mods, editing/VFX, product visualization, animation, and 3D printing. The scope and checks adapt to the intended use.
-
-## Benchmark 11 · Results and limitations
-
-Input references: [original product photographs](https://www.gmcamera.com/product/used-canon-ae-1-35mm-slr-silver-camera-w-50mm-f-1-8-lens/) · 10 views selected from the Green Mountain Camera gallery.
-
-| Metric | Draft 13 | No-skill control |
-|---|---:|---:|
-| Triangles | 500 / 500 | 222,444 |
-| GLB materials / primitives / maps | 1 / 1 / 3 × 3072² | — |
-| GLB size | 14.13 MB | 21.06 MB |
-| Wall time | 26:04 | 16:40 |
-| Uncached input + output (parent session) | 174,553 | 85,420 |
-
-<details>
-<summary>Test conditions, review costs and release checks</summary>
-
-All agreed technical budgets passed. External visual fidelity is PARTIAL despite the run's ACCEPTED delivery verdict. Actual spatial relief transfer and six paired views were established, not independent high-poly source fidelity or camera-calibrated replica accuracy. Three independent reviews used another 125,100 uncached-input-plus-output tokens (combined 299,653). The intake contained implementation hints; the unchanged control is not a new paired test. Runtime was not requested.
-
-The benchmark section records the development drafts. The final v6.3 changes passed focused regression and intake checks; a new full modeling benchmark of the release has not been run.
-
-</details>
-
-[All eleven benchmarks, version comparison and test conditions →](benchmarks/README.md)
 
 ## Compatibility
 
