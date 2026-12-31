@@ -13,17 +13,20 @@
 
 [![Five questions, three rotating microphones, mesh density, lettering and normal maps](benchmarks/shure-super-55-v6.3/assets/demo-en.gif)](benchmarks/shure-super-55-v6.3/README.md)
 
-### How to read the demo
+### What the three runs showed
 
-The three columns show separate chats. Only **Workflow 6.3** asked about the intended use and learned that a static game prop with a limit of 5,000 triangles was needed. It exported **4,996 triangles**.
+**Workflow 6.3** asked five questions and learned that the game needed a static microphone with a 5,000-triangle limit. The exported GLB used **4,996 triangles and one material**. After reimport into Blender, the model measured **188.02 mm** tall against 188 mm in the [Shure drawing](https://pubs.shure.com/view/guide/Super-55/en-US.pdf). It passed an independent review of the agreed views and details.
 
-- **No 3D skills** — the agent was told to use its own scripts and standard tools.
-- **Blender skills** — specialist skills were available for modeling, materials and export. The agent chose its own budget.
-- **Workflow 6.3** — the agent used the skill in this repository to clarify the brief and check the export.
+Neither of the other agents asked for the budget, so neither received it. Both built tilting heads.
 
-Both other agents built tilting heads. Neither received the game budget, so this test compares how the agents gathered requirements. It cannot tell us which would optimize best under the same limit.
+- **No 3D skills** — 451,710 triangles. This agent estimated dimensions from photos. Its model measured **176.4 mm** tall. The black handle plate was nearly rectangular, while the plate in the photo tapers toward the base.
+- **Blender skills without Workflow** — 207,956 triangles. This agent consulted the Shure drawing and matched the **188 mm** height.
 
-**Reference accuracy.** The model on the left has 451,710 triangles, yet its black handle plate is nearly rectangular. The plate in the photo tapers toward the base. The agent estimated a height of 176.4 mm, compared with 188 mm in the [Shure drawing](https://pubs.shure.com/view/guide/Super-55/en-US.pdf). Mesh density alone does not guarantee a close match.
+### How Workflow allocates triangles
+
+The skill guides the agent to study the topology and UV layouts of available professional models with similar uses and budgets. This helps the agent decide which details need geometry to preserve the silhouette and which can be represented with textures.
+
+On the Workflow microphone, the grille slots and connector openings are modeled in geometry. A normal map adds fine surface detail to the blue foam. The final close-up shows the same model with the map off and on.
 
 <details>
 <summary>Compare all three GLB exports</summary>
@@ -36,7 +39,7 @@ Both other agents built tilting heads. Neither received the game budget, so this
 | Materials | 10 | 8 | 1 |
 | Embedded images | 3 | 4 | 3 |
 | Size (MB) | 11.05 | 11.39 | 6.08 |
-| Height (mm) | 176.4 | 188 | 188 |
+| Height (mm) | 176.4 | 188 | 188.02 |
 | Head | Tilting | Tilting | Static |
 
 </details>
