@@ -29,7 +29,7 @@ The skill guides the agent to study the topology and UV layouts of available pro
 On the Workflow microphone, the grille slots and connector openings are modeled in geometry. A normal map adds fine surface detail to the blue foam. The final close-up shows the same model with the map off and on.
 
 <details>
-<summary>Compare all three GLB exports</summary>
+<summary>Compare GLB exports and token usage</summary>
 
 | GLB | No 3D skills | Blender skills | Workflow 6.3 |
 |---|---:|---:|---:|
@@ -41,6 +41,10 @@ On the Workflow microphone, the grille slots and connector openings are modeled 
 | Size (MB) | 11.05 | 11.39 | 6.08 |
 | Height (mm) | 176.4 | 188 | 188.02 |
 | Head | Tilting | Tilting | Static |
+| Main chat tokens¹ | 61,657 | 91,435 | 207,149 |
+| Including independent review¹ | 61,657 | 91,435 | **296,433** |
+
+¹ Uncached input plus output. In test 12, the Workflow main chat used 236% more than the no-3D-skills chat and 127% more than the Blender-skills chat. Only Workflow had a separate review. These are counts for this task, not billing estimates.
 
 </details>
 

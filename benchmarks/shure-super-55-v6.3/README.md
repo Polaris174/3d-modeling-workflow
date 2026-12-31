@@ -19,6 +19,20 @@
 
 Only the agent that asked received the limit. The comparison shows how questions changed the brief. The three runs had different constraints, so their triangle counts cannot isolate optimization performance.
 
+## Token usage
+
+The benchmark index uses **uncached input + output** for the main chat. Subtract cached input from all input, then add output once. The last column also counts cached input.
+
+| Session | Input | Cached input | Output | Uncached input + output | Total incl. cache |
+|---|---:|---:|---:|---:|---:|
+| No 3D skills | 1,484,358 | 1,440,286 | 17,585 | 61,657 | 1,501,943 |
+| Blender skills | 2,715,878 | 2,644,281 | 19,838 | 91,435 | 2,735,716 |
+| Workflow 6.3 · main chat | 11,642,370 | 11,478,775 | 43,554 | 207,149 | 11,685,924 |
+| Independent review · two passes | 1,537,407 | 1,456,112 | 7,989 | 89,284 | 1,545,396 |
+| **Workflow including review** | 13,179,777 | 12,934,887 | 51,543 | 296,433 | 13,231,320 |
+
+Source: final cumulative Codex usage counters, cross-checked against the sum of per-call usage and the recorded session totals. The separate review session is counted once across both passes. Neither control had a separate reviewer. Coordination and GIF production are excluded. These processing counts do not measure price or subscription quota.
+
 ## What changed between chats
 
 All three ran GPT-6.3 Astra High in separate Codex chats. The shared Russian request is paraphrased above. Each chat received the same archive path. Only the instructions about tools and isolation changed. The operator supplied details only in response to questions. The GIF condenses the exchange and shows the GLBs at the same camera scale, angles and lighting.

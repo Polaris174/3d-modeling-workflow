@@ -12,7 +12,14 @@
     "glb_sha256": "20430e07724133046174fa57cf9899ec62602c719cd990eadf853700bdfd5acd",
     "questions": 0,
     "provided_triangle_limit": null,
-    "mesh_objects": 136
+    "mesh_objects": 136,
+    "token_usage": {
+      "input": 2715878,
+      "cached_input": 2644281,
+      "output": 19838,
+      "total": 2735716,
+      "uncached_input_plus_output": 91435
+    }
   },
   "workflow_6_3": {
     "triangles": 4996,
@@ -27,7 +34,28 @@
     "glb_sha256": "65d2fe11e234cf5c0fa3f4b18b7283f9c0decd079d819b0494926c324ae5d041",
     "questions": 5,
     "provided_triangle_limit": 5000,
-    "mesh_objects": 1
+    "mesh_objects": 1,
+    "token_usage": {
+      "input": 11642370,
+      "cached_input": 11478775,
+      "output": 43554,
+      "total": 11685924,
+      "uncached_input_plus_output": 207149
+    },
+    "independent_reviewer_token_usage": {
+      "input": 1537407,
+      "cached_input": 1456112,
+      "output": 7989,
+      "total": 1545396,
+      "uncached_input_plus_output": 89284
+    },
+    "combined_token_usage": {
+      "input": 13179777,
+      "cached_input": 12934887,
+      "output": 51543,
+      "total": 13231320,
+      "uncached_input_plus_output": 296433
+    }
   },
   "without_3d_skills": {
     "triangles": 451710,
@@ -42,6 +70,13 @@
     "glb_sha256": "55e0a30ae4775c4f1bb5f0e2017c4297d904279316b4ee04a91a6e05950672e8",
     "questions": 0,
     "provided_triangle_limit": null,
-    "mesh_objects": 120
+    "mesh_objects": 120,
+    "token_usage": {
+      "input": 1484358,
+      "cached_input": 1440286,
+      "output": 17585,
+      "total": 1501943,
+      "uncached_input_plus_output": 61657
+    }
   }
 }
